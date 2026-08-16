@@ -35,6 +35,8 @@ cp config.example.json config.json
 
 token 解析顺序：`--token` 参数 → 环境变量 `MINERU_TOKEN` → `config.json`。
 
+> ⚠️ 使用本工具需**自备 MinerU API token**，并遵守 [MinerU API 服务条款](https://mineru.net/apiManage/docs)（文件大小、页数、每日额度等限制）。paper2md 只是 MinerU 云端 API 的客户端，不托管也不分发 MinerU 源码。
+
 ## 用法
 
 ```bash
@@ -83,6 +85,13 @@ paper2md/
 
 `pdf` · `markdown` · `mineru` · `obsidian` · `document-conversion` · `pdf-to-markdown`
 
+## Acknowledgments
+
+- 文档解析能力由 [MinerU](https://mineru.net)（OpenDataLab / MinerU Team）提供。paper2md 是其云端 API（`/api/v4`）的**独立客户端/集成**，**不包含 MinerU 源码**。
+- MinerU 采用 MinerU Open Source License（基于 Apache 2.0）。若你将基于本工具构建的服务对外提供给第三方，请按 MinerU 许可要求，在产品界面或公开文档的显著位置标明使用了 MinerU。
+- 详见 [`NOTICE`](./NOTICE)。
+
 ## License
 
-MIT
+Apache License 2.0 —— 详见 [LICENSE](./LICENSE)。  
+Copyright 2026 flowist99.

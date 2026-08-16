@@ -1,0 +1,24 @@
+paper2md
+Copyright 2026 flowist99
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Upstream attribution
+--------------------
+Document parsing is performed by MinerU (https://mineru.net), provided by
+OpenDataLab / the MinerU Team, under the MinerU Open Source License (based
+on Apache License 2.0, with additional terms).
+
+paper2md is an independent client/integration of the MinerU cloud API
+(https://mineru.net/api/v4). It does NOT redistribute, modify, or bundle any
+MinerU source code; it only calls the hosted parsing service over HTTPS using
+the user's own API token.
+
+If you build a service on top of paper2md and offer it to third parties, the
+MinerU license requires you to clearly indicate (in your product UI or public
+documentation) that MinerU is used. See https://github.com/opendatalab/MinerU
+for the current license text and any additional terms.
+
+End users are responsible for supplying their own MinerU API token and for
+complying with the MinerU API Terms of Service (file size, page, and daily
+quota limits, etc.).
