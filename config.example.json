@@ -1,0 +1,10 @@
+{
+  "token": "在此填入你的 MinerU Token（https://mineru.net 申请）",
+  "defaults": {
+    "model_version": "vlm",
+    "language": "ch",
+    "is_ocr": false,
+    "enable_formula": true,
+    "enable_table": true
+  }
+}

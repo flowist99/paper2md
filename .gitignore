@@ -1,0 +1,9 @@
+# 含敏感 token，切勿提交
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
