@@ -1,5 +1,7 @@
 # paper2md
 
+> 📖 English version: [README_EN.md](./README_EN.md)
+
 PDF / 论文 **高保真**转 Markdown —— 基于 [MinerU v4](https://mineru.net/api/v4) 精准解析 API，并在转换后做确定性后处理，**重点解决原模型在图片、表格、公式上的渲染缺陷**。
 
 > 零第三方依赖，仅用 Python 标准库。既是一个可直接用的命令行工具，也是一个可加载到 Codex / WorkBuddy / Claude Code 的 skill。
