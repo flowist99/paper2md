@@ -1,3 +1,5 @@
+
+
 # paper2md
 
 > 📖 English version: [README_EN.md](./README_EN.md)
@@ -67,7 +69,7 @@ cd paper2md
 
 ```bash
 cp config.example.json config.json
-# 编辑 config.json，把 "YOUR_MINERU_TOKEN" 换成真实 token（sk-xxxx）
+# 编辑 config.json，把 "在此填入你的 MinerU Token（https://mineru.net 申请）" 换成真实 token（sk-xxxx）
 ```
 
 token 解析顺序：`--token` 参数 → 环境变量 `MINERU_TOKEN` → `config.json`。
